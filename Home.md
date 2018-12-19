@@ -9,3 +9,10 @@ Potential additions or improvements include:
 1. Calculation of daily insolation as a function of latitude
 1. Calculation of polar cap area as a function of heliocentric longitude
 1. Calculation of simple models of polar cap retreat
+1. Calculation of the linear rate of recession (in deg lat, km, km**2, per day, per sol, per deg helio long)
+1. Calculation of the rate of CO2 release using a simple depth model
+1. Averaged latitude measurements regularly binned with heliocentric longitude, e.g., every 15 or 30 deg. Code for this exists in the work for rotational modulation of Jupiter's spectrum
+1. Non-linear fits to recession rate, e.g., moving averages
+1. Incorporation of additional observational and model recession data from the published literature
+1. Measurement of publicly available Mars images
+
