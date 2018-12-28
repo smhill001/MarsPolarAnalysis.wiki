@@ -4,7 +4,7 @@ This software package is designed to plot and analyze the advance and retreat of
 
 Potential additions or improvements include the following areas:
 1. General refactoring
-1. 1. Break the seasonal coverage and polar cap retreat functions into separate modules.
+   1. Break the seasonal coverage and polar cap retreat functions into separate modules.
 1. Standardize data retrieval from the WinJUPOS file to allow querying by solar longitude, pole, and cap/hood
 1. Averaged latitude measurements regularly binned with heliocentric longitude, e.g., every 15 or 30 deg. (Code for this exists in the work for rotational modulation of Jupiter's spectrum)
 1. Retrieval of areocentric _longitude_ in addition to latitude of measurements.
