@@ -2,8 +2,9 @@ Welcome to the Mars Polar Analysis wiki!
 
 This software package is designed to plot and analyze the advance and retreat of the seasonal polar caps of Mars. As input data, it takes measurements made in WinJUPOS (or potentially other sources) along with reference observations from the literature for comparison. It creates plots of latitude of the polar caps or polar hood clouds versus the heliocentric longitude of Mars. These plots include the sub-solar latitude as a function of heliocentric longitude as a measure of insolation. 
 
-Potential additions or improvements include:
-1. Break the seasonal coverage and polar cap retreat functions into separate modules.
+Potential additions or improvements include the following areas:
+1. General refactoring
+1. 1. Break the seasonal coverage and polar cap retreat functions into separate modules.
 1. Standardize data retrieval from the WinJUPOS file to allow querying by solar longitude, pole, and cap/hood
 1. Averaged latitude measurements regularly binned with heliocentric longitude, e.g., every 15 or 30 deg. (Code for this exists in the work for rotational modulation of Jupiter's spectrum)
 1. Retrieval of areocentric _longitude_ in addition to latitude of measurements.
