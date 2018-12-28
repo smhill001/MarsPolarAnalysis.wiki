@@ -14,7 +14,7 @@ Potential additions or improvements include the following areas:
    1. Polar plots showing latitude and longitude of measured cap edge
    1. Polar plots showing the advance and retreat of the caps as a function of areocentric latitude.
 1. Mean retreat analysis and modeling
-   1. Calculation of daily insolation as a function of latitude
+   1. Calculations of insolation including: at the sub-solar point, as a function of latitude, integrated over a Martian day, and creation of an annual Mars insolation map as a function of latitude and Ls.
    1. Calculation of polar cap area as a function of heliocentric longitude
    1. Calculation of simple models of polar cap retreat
    1. Calculation of the linear rate of recession (in deg lat, km, km**2, per day, per sol, per deg helio long)
